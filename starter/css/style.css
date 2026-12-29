@@ -97,9 +97,9 @@ img {
 
 .main-nav a {
   display: block;
-  line-height: 1.6;
   padding: 10px 12px;
   border-radius: 8px;
+  line-height: 1.6;
   font-weight: 700;
   text-decoration: none;
   color: #1d4ed8;
